@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>About Us — A P Jewellers, Prantij</title>
+<meta name="description" content="Learn about A P Jewellers' heritage since 1975 in Prantij, Gujarat. Discover our local design team, Soni family values, purity assurance, and custom work.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://apjewellers.vercel.app/about.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A P Jewellers">
+<meta property="og:title" content="About Us — A P Jewellers, Prantij">
+<meta property="og:description" content="Crafting trust and jewellery since 1975. Meet the Soni family and our Prantij design team.">
+<meta property="og:url" content="https://apjewellers.vercel.app/about.html">
+<meta property="og:image" content="https://apjewellers.vercel.app/assets/icons/icon-512.png">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#792D42">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AP Jewellers">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .about-story {
+    display: grid;
+    gap: 48px;
+    align-items: center;
+    margin-bottom: 56px;
+  }
+  @media (min-width: 900px) {
+    .about-story {
+      grid-template-columns: 1fr 1fr;
+    }
+    .about-story--reverse {
+      direction: rtl;
+    }
+    .about-story--reverse .about-story__content {
+      direction: ltr;
+    }
+  }
+  .about-story__media {
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    aspect-ratio: 3/2;
+  }
+  .about-story__media img {
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .about-story__content h2 {
+    font-size: var(--step-xl);
+    margin-bottom: 16px;
+  }
+  .about-story__content p {
+    color: var(--color-ink-soft);
+    margin-bottom: 16px;
+    font-size: var(--step-base);
+    line-height: 1.6;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    padding-block: 28px;
+    margin-block: 40px;
+  }
+  .about-stats__num {
+    font-family: var(--font-display);
+    font-size: var(--step-2xl);
+    color: var(--color-maroon);
+    font-weight: 700;
+  }
+  .about-stats__label {
+    font-size: var(--step-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-ink-soft);
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============================= HEADER ============================= -->
+<header class="site-header">
+  <div class="container header-bar">
+    <a href="index.html" class="brand" aria-label="A P Jewellers — home">
+      <img src="assets/logo.png" alt="A P Jewellers" width="150" height="50">
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="offers.html">Offers</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-call" href="tel:+919825925718">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        098259 25718
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+      <a href="tel:+919825925718" class="btn btn--primary btn--block">Call Showroom</a>
+      <a href="https://wa.me/919825925718" class="btn btn--outline btn--block">Message on WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================= HERO / PAGE HEAD ============================= -->
+  <section class="section section--alt">
+    <div class="container" style="text-align: center; max-width: 800px;">
+      <p class="eyebrow" style="justify-content: center;">Our Heritage</p>
+      <h1 style="font-size: clamp(2.2rem, 5vw, var(--step-3xl)); margin-bottom: 16px;">The Story of A P Jewellers</h1>
+      <p style="font-size: var(--step-md); color: var(--color-ink-soft);">Serving generations in Prantij and North Gujarat with purity, trust, and exceptional local design since 1975.</p>
+    </div>
+  </section>
+
+  <!-- ============================= BRAND VALUES ============================= -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Story Block 1 -->
+      <div class="about-story">
+        <div class="about-story__media">
+          <img src="assets/img/about-showroom.jpg" alt="A P Jewellers Luxury Showroom Interior" loading="lazy">
+        </div>
+        <div class="about-story__content">
+          <h2>Trust Built Over Generations</h2>
+          <p>Founded in 1975, A P Jewellers has remained a hallmark of reliability and relationship-building in Nava Bazar, Prantij. For over five decades, we have focused on customer guidance, transparency, and family-like customer service.</p>
+          <p>Our director, Hiren Soni, along with our experienced staff, works directly on the showroom floor to help each family choose the right pieces for their weddings, festivals, and personal milestones.</p>
+        </div>
+      </div>
+
+      <!-- Statistics strip -->
+      <div class="about-stats">
+        <div>
+          <div class="about-stats__num">1975</div>
+          <div class="about-stats__label">Established</div>
+        </div>
+        <div>
+          <div class="about-stats__num">50+</div>
+          <div class="about-stats__label">Years of Trust</div>
+        </div>
+        <div>
+          <div class="about-stats__num">100%</div>
+          <div class="about-stats__label">Hallmarked Gold</div>
+        </div>
+      </div>
+
+      <!-- Story Block 2 -->
+      <div class="about-story about-story--reverse">
+        <div class="about-story__media">
+          <img src="assets/img/founder-desk.jpg" alt="A P Jewellers Founder at His Desk" loading="lazy">
+        </div>
+        <div class="about-story__content">
+          <h2>Dedicated Leadership &amp; Custom Design</h2>
+          <p>Our design choices and custom orders are personally supervised by our founder and director, Hiren Soni. With over 50 years of collective gold design experience, our leaders work on direct software modeling, design sketching, and handcrafting parameters right from their desks in Prantij.</p>
+          <p>Unlike global chain stores that sell template catalog designs, we take pride in our Prantij-based team of jewellery designers. We develop contemporary and distinctive patterns that reflect the preferences of our North Gujarat community.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= OUR STAFF SECTION ============================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head" style="text-align: center; margin-inline: auto;">
+        <p class="eyebrow" style="justify-content: center;">Meet Our Team</p>
+        <h2>The faces behind our customer service</h2>
+        <p>At A P Jewellers, our staff members treat every visitor like family. Meet our dedicated team of gold, silver, and design consultants.</p>
+      </div>
+
+      <div style="display: grid; gap: 32px; grid-template-columns: 1fr; margin-bottom: 40px;">
+        <!-- Group photo -->
+        <div class="about-story" style="margin-bottom: 24px;">
+          <div class="about-story__media" style="aspect-ratio: 16/9; max-height: 400px;">
+            <img src="assets/img/about-staff-group.jpg" alt="A P Jewellers Staff Group Photo" loading="lazy" style="object-position: center 30%;">
+          </div>
+          <div class="about-story__content">
+            <h3>A Family that Serves Families</h3>
+            <p>Our entire showroom staff, led by our founders, gathered together in our showroom. We share a commitment to ensuring that every client from Prantij and North Gujarat receives authentic purity, clear documentation, and warm guidance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: grid; gap: 32px; grid-template-columns: 1fr;">
+        <!-- Women staff & Men staff split -->
+        <div style="display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+          <div class="detailed-testimonial" style="background: var(--color-white); border: 1px solid var(--color-border); padding: 24px; border-radius: var(--radius); flex-direction: column;">
+            <div style="border-radius: var(--radius); overflow: hidden; aspect-ratio: 16/10; margin-bottom: 16px;">
+              <img src="assets/img/about-staff-women.jpg" alt="A P Jewellers Women Sales and Consulting Staff" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position: center 25%;">
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: var(--step-md); margin-bottom: 8px;">Showroom Sales &amp; Consulting Team</h3>
+            <p style="font-size: var(--step-sm); color: var(--color-ink-soft); line-height: 1.5;">Our showroom sales and customer service team consists of polite, knowledgeable consultants who guide families patiently on sizes, ornament patterns, and gold purity parameters.</p>
+          </div>
+
+          <div class="detailed-testimonial" style="background: var(--color-white); border: 1px solid var(--color-border); padding: 24px; border-radius: var(--radius); flex-direction: column;">
+            <div style="border-radius: var(--radius); overflow: hidden; aspect-ratio: 16/10; margin-bottom: 16px;">
+              <img src="assets/img/about-staff-men.jpg" alt="A P Jewellers Men Management and Verification Staff" loading="lazy" style="width:100%; height:100%; object-fit:cover; object-position: center 25%;">
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: var(--step-md); margin-bottom: 8px;">Operations, Verification &amp; Security Team</h3>
+            <p style="font-size: var(--step-sm); color: var(--color-ink-soft); line-height: 1.5;">Our operations and security team ensures absolute transparency during gold rate calculations, weights testing, hallmarking inspection, and smooth billing processing.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= PURITY POLICY ============================= -->
+  <section class="section section--alt" style="background: var(--color-ink); color: var(--color-ivory);">
+    <div class="container" style="max-width: 800px; text-align: center;">
+      <p class="eyebrow" style="justify-content: center; color: var(--color-gold);">Assurance of Purity</p>
+      <h2 style="color: var(--color-ivory); font-size: var(--step-xl); margin-bottom: 20px;">Government Hallmarking &amp; Transparency</h2>
+      <p style="color: rgba(251, 246, 239, 0.82); line-height: 1.7; margin-bottom: 24px;">
+        Purity is the cornerstone of our legacy. We ensure that every gold ring, chain, earring, and necklace set we offer carries BIS Hallmarking. We encourage customers to inquire about purity parameters, making charges, and dynamic gold rates. There are no hidden fees—only transparent transactions.
+      </p>
+      <div class="hero-cta" style="justify-content: center; margin-top: 0;">
+        <a href="contact.html" class="btn btn--gold">Visit Showroom</a>
+        <a href="https://wa.me/919825925718" class="btn btn--outline">WhatsApp Enquiry</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="A P Jewellers" width="150" height="50">
+        <p>Gold, silver and diamond jewellery, made and designed in Prantij, Gujarat.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/apjewellersprantij" aria-label="A P Jewellers on Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/apjewellersprantij/" aria-label="A P Jewellers on Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Site">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Collections">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="collections.html#rings">Gold Rings</a></li>
+          <li><a href="collections.html#chains">Gold Chains</a></li>
+          <li><a href="collections.html#earrings">Gold Earrings</a></li>
+          <li><a href="collections.html#necklaces">Necklace Sets</a></li>
+          <li><a href="collections.html#payal">Silver Payal</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Gold: <a href="tel:+919825925718">098259 25718</a></li>
+          <li>Support: <a href="tel:+919909304400">099093 04400</a></li>
+          <li><a href="mailto:apjewellers001@gmail.com">apjewellers001@gmail.com</a></li>
+          <li><address>Soniwada Naka, Nava Bazar,<br>Prantij, Gujarat 383205</address></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-legal-note">
+      <strong>Disclaimer:</strong> Gold and silver prices vary with daily market rates and are confirmed in-store at the time of purchase; prices shown anywhere on this site (if any) are indicative only and not a binding quotation. Weights, purity and making charges are confirmed on the invoice at the time of sale. Offers shown under "Current Offers" are time-bound and subject to change or withdrawal without prior notice — please call to confirm an offer is still active before visiting. A P Jewellers is not responsible for typographical errors; please verify details in person or by phone. GSTIN: 24BGRPS4689H1ZK.
+      <br><br>
+      <strong>Reviews:</strong> Testimonial themes on this site are paraphrased summaries of publicly visible Google review sentiment and are not verbatim quotations. Google review rating is based on aggregate data from our verified Google Business Profile.
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> A P Jewellers. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="sitemap.html">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= MOBILE STICKY ACTION BAR ============================= -->
+<div class="mobile-action-bar">
+  <a href="tel:+919825925718">
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Gold
+  </a>
+  <a href="https://wa.me/919825925718">
+    <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.56L3 20l1.06-5.44A8.5 8.5 0 1 1 21 11.5z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // Set copyright footer year
+    const yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  });
+</script>
+<script src="js/offers-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
